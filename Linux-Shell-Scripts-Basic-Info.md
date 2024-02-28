@@ -10,8 +10,18 @@
 2. One of the most important and easiest to forget elements is converting a script to an executable. 
   **chmod +x [file name] or chmod 755 [file name]**
 
-3. 
+3. Understanding permissions
 ![image](https://github.com/Jbshoucair/DevOps/assets/161626106/a33cd2d4-49dc-4324-87db-fd2feb7b157e)
+
+4. Different Types of Loops
+- While loop
+- For loop
+- Until loop
+- Select loop
+
+5. Conditional Statements are used to perform different actions based on different conditions. 
+
+
 
 
 
