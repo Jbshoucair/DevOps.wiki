@@ -10,5 +10,5 @@
 8. Select VM network for Network Adapter 1. 
 9. CD/DVD Drive should be set to Datastore ISO file. 
 
-***test***
+'''test'''
 
